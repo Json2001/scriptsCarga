@@ -1,0 +1,135 @@
+[
+  {
+    "placa": "GCW299",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "GCW301",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "GCW303",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "GCW305",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "GCW306",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "GVY564",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "HFP391",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "HFP395",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "HFP414",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "IDU706",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "JUZ125",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "JUZ175",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "KFX755",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "KFX757",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "MKN079",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "MPW644",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "WNK247",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "WNK249",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  },
+  {
+    "placa": "WNK372",
+    "status": 200,
+    "body": {
+      "message": "Vehículo asociado correctamente al cliente corporativo"
+    }
+  }
+]
